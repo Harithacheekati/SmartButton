@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.login-button:hover {
+    background-color: #0056b3;
+}
+.register-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.register-button:hover {
+    background-color: #0056b3;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Our Website</h1>
+        {% comment %} <a href="loginpage.html" class="login-button">Login</a> {% endcomment %}
+        <a href="/login" class="login-button">Login</a>
+        <br>
+        <br><br>
+        {% comment %} <a href="signup.html" class="login-button">register</a> {% endcomment %}
+        <a href="/signup" class="login-button">register</a>
+    </div>
+
+    <script>
+        function handleLogin() {
+            alert("Login button clicked!");
+            // Here you can add more logic to handle the login process
+        }
+        function handleRegister() {
+            alert("register button clicked!");
+            // Here you can add more logic to handle the login process
+        }
+    </script>
+
+</body>
+</html>
